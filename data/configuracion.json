@@ -1,0 +1,109 @@
+{
+  "categorias": {
+    "admision": {
+      "nombre": "Admisión",
+      "perfiles": [
+        "postulante"
+      ]
+    },
+    "matricula": {
+      "nombre": "Matrícula, becas y licencias",
+      "perfiles": [
+        "estudiante"
+      ]
+    },
+    "convalidacion": {
+      "nombre": "Convalidaciones",
+      "perfiles": [
+        "estudiante"
+      ]
+    },
+    "traslados": {
+      "nombre": "Traslados",
+      "perfiles": [
+        "estudiante",
+        "postulante"
+      ]
+    },
+    "efsrt": {
+      "nombre": "Prácticas (EFSRT)",
+      "perfiles": [
+        "estudiante"
+      ]
+    },
+    "evaluacion": {
+      "nombre": "Evaluación de aprendizajes",
+      "perfiles": [
+        "estudiante"
+      ]
+    },
+    "documentos": {
+      "nombre": "Constancias, certificados y copias",
+      "perfiles": [
+        "estudiante",
+        "egresado"
+      ]
+    },
+    "titulo": {
+      "nombre": "Grado y título",
+      "perfiles": [
+        "egresado"
+      ]
+    },
+    "cursos": {
+      "nombre": "Cursos y certificaciones",
+      "perfiles": [
+        "publico",
+        "estudiante",
+        "egresado"
+      ]
+    },
+    "servicios": {
+      "nombre": "Alquileres y servicios",
+      "perfiles": [
+        "publico"
+      ]
+    }
+  },
+  "perfiles": [
+    {
+      "id": "todos",
+      "nombre": "Ver todo",
+      "descripcion": "Los trámites del TUPA y los procesos del MPA"
+    },
+    {
+      "id": "postulante",
+      "nombre": "Postulante",
+      "descripcion": "Quiero ingresar al instituto"
+    },
+    {
+      "id": "estudiante",
+      "nombre": "Estudiante",
+      "descripcion": "Estoy cursando un programa"
+    },
+    {
+      "id": "egresado",
+      "nombre": "Egresado",
+      "descripcion": "Terminé y quiero mi grado o título"
+    },
+    {
+      "id": "publico",
+      "nombre": "Público y empresas",
+      "descripcion": "Cursos, alquileres y servicios"
+    }
+  ],
+  "programas": [
+    "Gestión Administrativa",
+    "Administración de Redes y Comunicaciones",
+    "Electricidad Industrial",
+    "Mecatrónica Automotriz"
+  ],
+  "semestres": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V",
+    "VI"
+  ]
+}

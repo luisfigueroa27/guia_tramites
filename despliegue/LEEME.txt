@@ -1,0 +1,13 @@
+CARPETA LISTA PARA SUBIR A CPANEL
+=================================
+public_html/            -> contenido para la carpeta public_html del hosting
+  index.html, assets/, .htaccess   (guía en React, ya compilada con VITE_BASE=/)
+  api/                             (API en PHP)
+
+Antes de que funcione:
+1. Importar ../database/guia_tramites.sql en phpMyAdmin (base creada desde cPanel).
+2. Copiar api/config/config.example.php como api/config/config.php y completar la base y jwt_secreto.
+3. Activar "Show Hidden Files" en el Administrador de archivos para subir los .htaccess.
+
+Pasos completos: specs/001-guia-tramites-v2/quickstart.md
+Si la guía va en una subcarpeta, vuelve a compilar el frontend con VITE_BASE=/subcarpeta/.

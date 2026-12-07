@@ -1,0 +1,1708 @@
+{
+  "fuente": "Manual de Procesos Académicos (MPA) 2025–2031 – IES Público Manuel Antonio Hierro Pozo",
+  "nota": "Transcrito del PDF escaneado. Los costos oficiales que muestra la guía son los del TUPA 2026; cuando el MPA indica otro monto se muestra como aviso.",
+  "modalidadPago": "Pago en efectivo, de manera presencial, en Caja del instituto. Si el monto sube, se comunica antes del pago.",
+  "procesos": [
+    {
+      "id": "1a",
+      "nombre": "Admisión ordinaria",
+      "pagina": 6,
+      "tupa": [
+        "1.1"
+      ],
+      "descripcion": "Permite a quienes terminaron la educación básica postular a una vacante. Las vacantes se asignan por orden de mérito y se difunden en la web y en material impreso.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Anexo 2 – Ficha de postulante",
+        "Recibo por derecho de inscripción",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 300,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre el examen de admisión."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de examen de admisión."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Recibe el expediente."
+        ],
+        [
+          "Secretario Académico",
+          "Evalúa el expediente, registra al postulante y publica la lista de postulantes."
+        ],
+        [
+          "Comisión de Admisión",
+          "Aplica el examen de admisión y publica los resultados."
+        ]
+      ]
+    },
+    {
+      "id": "1b-A",
+      "nombre": "Admisión por exoneración: deportistas calificados y estudiantes talentosos",
+      "pagina": 9,
+      "tupa": [
+        "1.2.1"
+      ],
+      "descripcion": "Para deportistas calificados, primeros puestos de la educación básica y artistas calificados.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Anexo 2 – Ficha de postulante",
+        "Recibo por derecho a trámite",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Acreditación del IPD (deportistas calificados), según corresponda",
+        "Acreditación de primer puesto de la educación básica (estudiantes talentosos), según corresponda",
+        "Acreditación como artista calificado, según corresponda",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 200,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de exonerados."
+        ],
+        [
+          "Caja",
+          "Registra la boleta por derecho de examen de admisión por exoneración."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Recibe el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa los expedientes, emite el acto resolutivo y publica los resultados."
+        ]
+      ],
+      "nota": "En el procedimiento del MPA la boleta figura por S/ 250.00, pero el cuadro de requisitos del mismo manual dice S/ 200.00."
+    },
+    {
+      "id": "1b-B",
+      "nombre": "Admisión por exoneración: servicio militar voluntario",
+      "pagina": 12,
+      "tupa": [
+        "1.2.2"
+      ],
+      "descripcion": "Para jóvenes que prestan o prestaron servicio militar voluntario.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Anexo 2 – Ficha de postulante",
+        "Recibo por derecho a trámite",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Constancia de la Oficina de Registro Militar",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 200,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de exonerados."
+        ],
+        [
+          "Caja",
+          "Registra la boleta por derecho de examen de admisión por exoneración."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Recibe el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa los expedientes, emite el acto resolutivo y publica los resultados."
+        ]
+      ],
+      "nota": "En el procedimiento del MPA la boleta figura por S/ 250.00, pero el cuadro de requisitos del mismo manual dice S/ 200.00."
+    },
+    {
+      "id": "1c-1",
+      "nombre": "Ingreso extraordinario: Plan Integral de Reparaciones (PIR)",
+      "pagina": 14,
+      "tupa": [
+        "1.2.3"
+      ],
+      "descripcion": "Para personas acogidas a la Ley 28592 (afectados por la violencia social). Están exoneradas del pago.",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Constancia de ser beneficiario del Plan Integral de Reparaciones",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 0,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de ingreso extraordinario."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 0.00) por derecho de ingreso extraordinario."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Completa la ficha de postulante y presenta el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa el expediente según el puntaje, emite el acto resolutivo y publica los resultados."
+        ]
+      ]
+    },
+    {
+      "id": "1c-2",
+      "nombre": "Ingreso extraordinario: personas con discapacidad o habilidades especiales",
+      "pagina": 16,
+      "tupa": [
+        "1.2.4"
+      ],
+      "descripcion": "Cubre las vacantes reservadas por la Ley 29973 (Ley General de la Persona con Discapacidad).",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Documento que acredite la condición de persona con discapacidad o habilidades especiales (por ejemplo, CONADIS)",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 200,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de ingreso extraordinario."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 250.00) por derecho de ingreso extraordinario."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Completa la ficha de postulante y presenta el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa el expediente según el puntaje, emite el acto resolutivo y publica los resultados."
+        ]
+      ],
+      "nota": "El MPA dice que estas personas están exoneradas, pero su cuadro indica S/ 200.00 y el procedimiento una boleta de S/ 250.00."
+    },
+    {
+      "id": "1c-3",
+      "nombre": "Ingreso extraordinario: reinserción escolar por embarazo",
+      "pagina": 18,
+      "tupa": [
+        "1.2.5"
+      ],
+      "descripcion": "Cumple el literal h) del artículo 18 de la Ley 28044, modificada por la Ley 29600.",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Documento que acredite el embarazo o partida de nacimiento del hijo(a)",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 150,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de ingreso extraordinario."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 150.00) por derecho de ingreso extraordinario."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Completa la ficha de postulante y presenta el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa el expediente según el puntaje, emite el acto resolutivo y publica los resultados."
+        ]
+      ]
+    },
+    {
+      "id": "1c-4",
+      "nombre": "Ingreso extraordinario: personas adultas mayores",
+      "pagina": 20,
+      "tupa": [
+        "1.2.6"
+      ],
+      "descripcion": "Cumple el artículo 38 del Reglamento de la Ley 30490, Ley de la Persona Adulta Mayor.",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 150,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de ingreso extraordinario."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 150.00) por derecho de ingreso extraordinario."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Completa la ficha de postulante y presenta el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa el expediente según el puntaje, emite el acto resolutivo y publica los resultados."
+        ]
+      ]
+    },
+    {
+      "id": "1c-5",
+      "nombre": "Ingreso extraordinario: personas con discapacidad de las Fuerzas Armadas y PNP",
+      "pagina": 22,
+      "tupa": [
+        "1.2.7"
+      ],
+      "descripcion": "Cumple el artículo 12 de la Ley 29643. Están exoneradas del pago.",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Documento que acredite pertenecer a las Fuerzas Armadas o a la Policía Nacional y la condición de persona con discapacidad",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades"
+      ],
+      "costo": 0,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Solicita informes sobre la modalidad de ingreso extraordinario."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 0.00) por derecho de ingreso extraordinario."
+        ],
+        [
+          "Postulante / Mesa de partes",
+          "Completa la ficha de postulante y presenta el expediente."
+        ],
+        [
+          "Comisión de Admisión",
+          "Evalúa el expediente según el puntaje, emite el acto resolutivo y publica los resultados."
+        ]
+      ]
+    },
+    {
+      "id": "1d",
+      "nombre": "Admisión por el Centro de Preparación Académica",
+      "pagina": 24,
+      "tupa": [
+        "10.1"
+      ],
+      "descripcion": "Para quienes ocuparon uno de los cinco primeros puestos de un programa de estudios en el centro de preparación del instituto.",
+      "requisitos": [
+        "Anexo 2 – Ficha de postulante",
+        "Recibo por derecho a trámite",
+        "Fotocopia de DNI o carné de extranjería",
+        "01 fotografía reciente tamaño pasaporte con fondo blanco",
+        "Constancia de haber ocupado uno de los cinco primeros puestos del programa con nota mínima de once (11)"
+      ],
+      "costo": 350,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Postulante / Mesa de partes",
+          "Presenta la constancia de haber obtenido la vacante en uno de los cinco primeros puestos."
+        ],
+        [
+          "Caja",
+          "Registra la boleta (S/ 350.00) por derecho de admisión por el centro de preparación."
+        ],
+        [
+          "Comisión de Admisión",
+          "Recibe el expediente y emite el acto resolutivo."
+        ]
+      ]
+    },
+    {
+      "id": "2a",
+      "nombre": "Matrícula de ingresantes",
+      "pagina": 26,
+      "tupa": [
+        "2.1"
+      ],
+      "descripcion": "Registra por primera vez al ingresante en su programa; desde ahí tiene la condición de estudiante. Su código de matrícula es su DNI (o carné de extranjería o pasaporte).",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de matrícula",
+        "Constancia de ingreso",
+        "Acreditar haber concluido la Educación Básica en cualquiera de sus modalidades",
+        "Si entras por traslado o convalidación, el documento que lo sustente"
+      ],
+      "costo": 150,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Ingresante / Mesa de partes",
+          "Recoge la constancia de ingreso y revisa el cronograma de matrícula."
+        ],
+        [
+          "Caja",
+          "Verifica la lista de ingresantes y cobra la matrícula."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica los requisitos. Si no cumples, emite un reporte de observaciones."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la matrícula en el sistema REGISTRA y entrega la ficha de matrícula."
+        ]
+      ]
+    },
+    {
+      "id": "2b",
+      "nombre": "Ratificación de matrícula",
+      "pagina": 28,
+      "tupa": [
+        "2.2",
+        "2.3"
+      ],
+      "descripcion": "Se hace desde el segundo periodo académico y es obligatoria para seguir siendo estudiante. Debes haber sido promovido (más del 51 % de unidades didácticas aprobadas). Se ratifica por unidades didácticas.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de ratificación de matrícula",
+        "Boleta de notas del periodo anterior",
+        "No tener deudas con el instituto"
+      ],
+      "costo": 150,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa su boleta de notas y el cronograma de matrícula."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de ratificación de matrícula."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Completa el FUT de solicitud de matrícula."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa la solicitud y registra la matrícula en el sistema REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "2c",
+      "nombre": "Matrícula extemporánea",
+      "pagina": 30,
+      "tupa": [
+        "2.4",
+        "2.5"
+      ],
+      "descripcion": "Para matricularte fuera del plazo regular. Se hace dentro de los tres (03) días siguientes a la fecha de la matrícula regular.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de matrícula extemporánea",
+        "Boleta de notas del periodo anterior",
+        "No tener deudas con el instituto"
+      ],
+      "costo": 200,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa su boleta de notas y el cronograma de matrícula."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de matrícula extemporánea."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Completa el FUT de solicitud de matrícula."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa la solicitud y registra la matrícula en el sistema REGISTRA."
+        ]
+      ],
+      "nota": "El MPA fija S/ 200.00; el TUPA 2026 fija S/ 160.00 (desde 2025) y S/ 130.00 (V y VI semestre)."
+    },
+    {
+      "id": "3",
+      "nombre": "Reserva de matrícula",
+      "pagina": 32,
+      "tupa": [
+        "2.7"
+      ],
+      "descripcion": "Para ingresantes que no pueden empezar: se pide antes de terminar la matrícula, por hasta cuatro (04) periodos, por salud, motivos judiciales, viajes de fuerza mayor u otros. Si no te reincorporas a tiempo, pierdes la vacante (puedes volver a postular y convalidar).",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de reserva de matrícula"
+      ],
+      "costo": 50,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Se informa sobre los requisitos."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de reserva de matrícula."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Completa el FUT pidiendo la reserva."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa la solicitud y elabora el informe."
+        ],
+        [
+          "Director General",
+          "Firma la resolución directoral (RD) que autoriza la reserva."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la reserva en el sistema REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "4a",
+      "nombre": "Licencia de estudios a solicitud",
+      "pagina": 36,
+      "tupa": [
+        "2.8"
+      ],
+      "descripcion": "Para estudiantes matriculados que deben ausentarse por fuerza mayor (salud, fallecimiento de un familiar directo, asuntos judiciales, etc.). Hasta cuatro periodos consecutivos; se pide antes de la quinta semana del periodo. Al volver ratificas tu matrícula.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de licencia de estudios"
+      ],
+      "costo": 50,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita información sobre la licencia."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de licencia de estudios."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Completa el FUT pidiendo la licencia."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa el expediente y elabora el informe."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza la licencia."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la licencia en el sistema REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "4b",
+      "nombre": "Licencia de parte",
+      "pagina": 38,
+      "tupa": [
+        "2.9"
+      ],
+      "descripcion": "El instituto la otorga de oficio, hasta por dos periodos, a quien dejó de asistir por motivos excepcionales y no pudo pedirla a tiempo. Para ratificar la matrícula se paga el derecho de licencia.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de licencia de estudios"
+      ],
+      "costo": 50,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Secretario Académico",
+          "Verifica la asistencia de los estudiantes y elabora el informe de licencia de parte."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza la licencia."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la licencia en el sistema REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "5",
+      "nombre": "Reincorporación",
+      "pagina": 39,
+      "tupa": [
+        "2.10"
+      ],
+      "descripcion": "Para volver después de una reserva o licencia. Puedes pedirla antes de que termine el plazo. Si cambió el plan de estudios, se aplica la convalidación que corresponda.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de reincorporación",
+        "Boleta de notas de periodos anteriores o ficha de seguimiento académico (Anexo 3)",
+        "Copia de la resolución de reserva o licencia",
+        "Recibo por derecho de matrícula"
+      ],
+      "costo": "S/ 50.00 + S/ 150.00 de matrícula",
+      "plazoDias": 3,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa el cronograma de matrícula."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de reincorporación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Completa el FUT pidiendo la reincorporación."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa el expediente y elabora el informe."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza la reincorporación."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de matrícula."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la reincorporación en REGISTRA y entrega la ficha de matrícula."
+        ]
+      ],
+      "nota": "El MPA suma S/ 200.00 en total: S/ 50.00 de reincorporación y S/ 150.00 de matrícula."
+    },
+    {
+      "id": "6a",
+      "nombre": "Convalidación entre planes de estudio",
+      "pagina": 42,
+      "tupa": [
+        "3.1",
+        "3.2"
+      ],
+      "descripcion": "Reconoce unidades didácticas o módulos ya aprobados cuando cambia tu plan de estudios, cuando cambias de programa o por convenio con la secundaria (transitabilidad). La unidad debe coincidir al menos en un 80 % y tener el mismo nivel.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Resolución que autoriza el traslado (si corresponde)",
+        "Recibo por derecho de convalidación",
+        "Certificado de estudios del instituto de procedencia",
+        "Sílabos del programa de estudios",
+        "Unidades didácticas aprobadas",
+        "Requisitos de la norma de transitabilidad, si corresponde"
+      ],
+      "costo": 35,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa el cronograma de matrícula y consulta sobre la convalidación."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica los requisitos. Si no cumples, el Jefe de Unidad Académica emite un informe de no cumplimiento."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de convalidación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT pidiendo la convalidación."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Verifica el expediente y realiza la convalidación."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza la convalidación."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la convalidación en REGISTRA."
+        ]
+      ],
+      "nota": "El MPA fija S/ 35.00 para la convalidación entre planes; el TUPA 2026 fija S/ 80.00 (3.1) y S/ 35.00 por unidades didácticas (3.2)."
+    },
+    {
+      "id": "6b",
+      "nombre": "Convalidación por unidades de competencia",
+      "pagina": 45,
+      "tupa": [
+        "3.3"
+      ],
+      "descripcion": "Reconoce una certificación de competencias laborales vigente (de un centro autorizado) o un certificado modular, contrastándolos con las unidades de competencia del programa. Si convalidas un módulo completo, se te reconocen todos sus créditos.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de convalidación por unidad de competencia",
+        "Resolución que autoriza el traslado (si corresponde)",
+        "Certificado de estudios y sílabos del instituto de origen",
+        "Certificado de competencia laboral o certificado modular, según corresponda"
+      ],
+      "costo": 55,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa el cronograma y consulta sobre la convalidación."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica los requisitos. Si no cumples, el Jefe de Unidad Académica emite un informe de no cumplimiento."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de convalidación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT pidiendo la convalidación."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Verifica el expediente y realiza la convalidación."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza la convalidación."
+        ],
+        [
+          "Secretario Académico",
+          "Registra la convalidación en REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "7a",
+      "nombre": "Traslado interno",
+      "pagina": 48,
+      "tupa": [
+        "4.1"
+      ],
+      "descripcion": "Cambio a otro programa del mismo instituto (en ambos sentidos). Debes haber terminado al menos el primer periodo y como máximo el segundo, y debe haber vacante. Se pide antes de que termine la matrícula; incluye la convalidación entre planes.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de traslado interno",
+        "Resolución que autoriza el traslado",
+        "Constancia de vacante",
+        "Certificado de estudios original que acredite haber culminado al menos el primer periodo"
+      ],
+      "costo": 150,
+      "plazoDias": 5,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Revisa el cronograma y pregunta si hay vacante."
+        ],
+        [
+          "Secretario Académico",
+          "Confirma si existe vacante."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de traslado interno."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT pidiendo el traslado."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Verifica el expediente y realiza la convalidación."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza el traslado."
+        ],
+        [
+          "Secretario Académico",
+          "Registra el traslado en REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "7b",
+      "nombre": "Traslado externo (si vienes de otro instituto)",
+      "pagina": 51,
+      "tupa": [
+        "4.2"
+      ],
+      "descripcion": "Para estudiantes de otro instituto que quieren continuar aquí. Debes haber terminado al menos el primer periodo y como máximo el segundo, y debe haber vacante.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Constancia de vacante para traslado externo",
+        "Recibo por derecho de traslado externo",
+        "Expediente de traslado: ficha de matrícula, certificado de estudios del instituto de procedencia, certificado de secundaria, copia de DNI, 02 fotografías tamaño pasaporte y resolución que autoriza el traslado",
+        "Sílabos, para el informe de unidades didácticas convalidadas"
+      ],
+      "costo": 300,
+      "plazoDias": 7,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita información y la constancia de vacante."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de traslado externo."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT con el expediente de traslado."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Evalúa los sílabos y emite el informe de unidades convalidadas."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza el traslado."
+        ],
+        [
+          "Secretario Académico",
+          "Registra el traslado en REGISTRA."
+        ]
+      ]
+    },
+    {
+      "id": "7c",
+      "nombre": "Traslado externo (si te vas a otro instituto)",
+      "pagina": 53,
+      "tupa": [
+        "4.3"
+      ],
+      "descripcion": "Para estudiantes de este instituto que se trasladan a otro. Debes haber terminado al menos el primer periodo y como máximo el segundo.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de traslado externo",
+        "Constancia de vacante del instituto de destino"
+      ],
+      "costo": 350,
+      "plazoDias": 7,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita información sobre el traslado externo."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de traslado externo."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT con la constancia de vacante del instituto de destino."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y emite informe."
+        ],
+        [
+          "Director General",
+          "Firma la RD que autoriza el traslado."
+        ],
+        [
+          "Secretario Académico",
+          "Registra el traslado en REGISTRA y te entrega tu legajo personal."
+        ]
+      ]
+    },
+    {
+      "id": "8a",
+      "nombre": "Constancia de ingreso",
+      "pagina": 55,
+      "tupa": [
+        "5.1"
+      ],
+      "descripcion": "Documento oficial para quien obtuvo una vacante, sea cual sea la modalidad de ingreso.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de constancia de ingreso"
+      ],
+      "costo": 10,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Ingresante / Mesa de partes",
+          "Solicita la constancia de ingreso."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica la lista de ingresantes y elabora la constancia."
+        ],
+        [
+          "Director General",
+          "Firma la constancia."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega la constancia."
+        ]
+      ]
+    },
+    {
+      "id": "8b",
+      "nombre": "Constancia de egreso",
+      "pagina": 57,
+      "tupa": [
+        "5.2"
+      ],
+      "descripcion": "Acredita que terminaste todas las unidades didácticas y las EFSRT de tu programa.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de constancia de egreso",
+        "Ficha de seguimiento académico (Anexo 3)",
+        "No tener deudas pendientes con el instituto"
+      ],
+      "costo": 25,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita la constancia de egreso."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de constancia de egreso."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT para la constancia de egreso."
+        ],
+        [
+          "Secretario Académico",
+          "Elabora la constancia de egreso."
+        ],
+        [
+          "Director General",
+          "Firma la constancia de egreso."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega la constancia de egreso."
+        ]
+      ],
+      "nota": "El MPA fija S/ 25.00; el TUPA 2026 fija S/ 10.00."
+    },
+    {
+      "id": "8c",
+      "nombre": "Constancia de no adeudar",
+      "pagina": 59,
+      "tupa": [
+        "5.3"
+      ],
+      "descripcion": "Acredita que no tienes obligaciones pendientes con el instituto.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de constancia de no adeudar"
+      ],
+      "costo": 25,
+      "plazoDias": 3,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita la constancia de no adeudar."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de constancia."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Jefe de Unidad Administrativa",
+          "Verifica que no tengas cuentas pendientes y emite su informe."
+        ],
+        [
+          "Coordinador de área académica",
+          "Verifica que no tengas pendientes en el área y emite su informe."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa los informes y elabora la constancia."
+        ],
+        [
+          "Director General",
+          "Firma la constancia."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega la constancia."
+        ]
+      ],
+      "nota": "El MPA fija S/ 25.00; el TUPA 2026 fija S/ 10.00."
+    },
+    {
+      "id": "8d",
+      "nombre": "Constancia de estudios",
+      "pagina": 61,
+      "tupa": [
+        "5.4"
+      ],
+      "descripcion": "Acredita que cursas o cursaste estudios en un programa hasta la fecha de la solicitud.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de constancia de estudios"
+      ],
+      "costo": 15,
+      "plazoDias": 3,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita la constancia de estudios."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de constancia de estudios."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT para la constancia de estudios."
+        ],
+        [
+          "Secretario Académico",
+          "Elabora la constancia de estudios."
+        ],
+        [
+          "Director General",
+          "Firma la constancia de estudios."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega la constancia de estudios."
+        ]
+      ],
+      "nota": "El MPA fija S/ 15.00; el TUPA 2026 fija S/ 10.00."
+    },
+    {
+      "id": "8e",
+      "nombre": "Certificado de estudios",
+      "pagina": 63,
+      "tupa": [
+        "5.8"
+      ],
+      "descripcion": "Acredita tus calificaciones hasta la fecha, en el modelo único nacional. Se paga por periodo académico concluido.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de certificado de estudios",
+        "Dos (02) fotografías recientes tamaño pasaporte con fondo blanco"
+      ],
+      "costo": 120,
+      "plazoDias": 3,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita el certificado de estudios."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de certificado."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Secretario Académico",
+          "Elabora el certificado."
+        ],
+        [
+          "Director General",
+          "Firma el certificado."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega el certificado."
+        ]
+      ]
+    },
+    {
+      "id": "8f",
+      "nombre": "Certificado modular",
+      "pagina": 65,
+      "tupa": [
+        "5.9"
+      ],
+      "descripcion": "Certifica las competencias de un módulo: todas sus unidades aprobadas con nota mínima de 13 y las EFSRT del módulo completas.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de certificado modular",
+        "Dos (02) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Ficha de seguimiento académico (Anexo 3)",
+        "Fotocopia de DNI o carné de extranjería",
+        "Informe del coordinador de área académica sobre las EFSRT"
+      ],
+      "costo": 35,
+      "plazoDias": 7,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita el certificado modular."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de certificado."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Coordinador de área académica",
+          "Organiza el expediente."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y elabora el certificado."
+        ],
+        [
+          "Director General",
+          "Firma el certificado."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega el certificado."
+        ]
+      ],
+      "nota": "El MPA fija S/ 35.00; el TUPA 2026 fija S/ 30.00."
+    },
+    {
+      "id": "9",
+      "nombre": "Grado de bachiller técnico",
+      "pagina": 67,
+      "tupa": [
+        "6.1"
+      ],
+      "descripcion": "Se otorga al egresado que aprobó un programa de al menos 120 créditos y acredita un idioma extranjero o lengua originaria. Si hay trabajo escrito, se revisa el plagio (hasta 25 % de similitud).",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de grado de bachiller técnico",
+        "Haber aprobado el programa con un mínimo de 120 créditos",
+        "Constancia de haber cumplido las EFSRT",
+        "Dos (02) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Documento que acredite un idioma extranjero o una lengua originaria"
+      ],
+      "costo": 600,
+      "plazoDias": 30,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita los requisitos."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de grado."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y emite el grado."
+        ],
+        [
+          "Director General",
+          "Firma el grado e informa al MINEDU."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega el grado."
+        ]
+      ]
+    },
+    {
+      "id": "10a",
+      "nombre": "Título profesional técnico por trabajo de aplicación profesional",
+      "pagina": 70,
+      "tupa": [
+        "6.2"
+      ],
+      "descripcion": "Necesitas el grado de bachiller técnico. Desarrollas y sustentas un trabajo que resuelve un problema real de tu profesión (hasta 2 bachilleres del mismo programa o 4 si es multidisciplinario), ante un jurado de 3 a 5 personas. Tienes hasta 6 años desde que egresas para iniciar la titulación.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Cuatro (04) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Recibo por derecho de título profesional técnico",
+        "Certificado de estudios que acredite haber culminado el programa",
+        "Grado de bachiller técnico",
+        "Acta de haber aprobado el trabajo de aplicación profesional",
+        "Constancia de no adeudo",
+        "Constancia del curso de actualización, si corresponde",
+        "Constancia de complementación de aprendizaje con fines de titulación, si corresponde"
+      ],
+      "costo": 1550,
+      "plazoDias": 60,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita los requisitos para el título."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de titulación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT para la titulación."
+        ],
+        [
+          "Jefe de Unidad Académica / Comité de titulación",
+          "Designa al asesor y al comité de titulación."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y proyecta la resolución de expedito."
+        ],
+        [
+          "Director General",
+          "Firma la RD que te declara expedito."
+        ],
+        [
+          "Comité de titulación",
+          "Recibe la sustentación del trabajo de aplicación."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa el informe del comité, publica resultados y emite la RD de otorgamiento."
+        ],
+        [
+          "Director General",
+          "Firma la RD de otorgamiento."
+        ],
+        [
+          "Secretario Académico",
+          "Hace el caligrafiado del título."
+        ],
+        [
+          "Director General",
+          "Firma el título."
+        ],
+        [
+          "Secretario Académico",
+          "Registra en el sistema TITULA."
+        ],
+        [
+          "MINEDU",
+          "Emite el código del título previa verificación."
+        ],
+        [
+          "Secretario Académico",
+          "Registra en el libro y entrega el título."
+        ]
+      ]
+    },
+    {
+      "id": "10b",
+      "nombre": "Título profesional técnico por examen de suficiencia profesional",
+      "pagina": 74,
+      "tupa": [
+        "6.3"
+      ],
+      "descripcion": "Necesitas el grado de bachiller técnico. El examen tiene una parte escrita (30 %) y una práctica (70 %) ante un jurado de 2 a 4 personas. Tienes hasta tres (3) oportunidades; si no apruebas, debes elegir otra modalidad.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Cuatro (04) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Recibo por derecho de título profesional técnico",
+        "Certificado de estudios que acredite haber culminado el programa",
+        "Grado de bachiller técnico",
+        "Acta de haber aprobado el examen de suficiencia profesional",
+        "Constancia de no adeudo",
+        "Constancia del curso de actualización, si corresponde",
+        "Constancia de complementación de aprendizaje con fines de titulación, si corresponde"
+      ],
+      "costo": 1550,
+      "plazoDias": 60,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita los requisitos para el título."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de titulación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT para la titulación."
+        ],
+        [
+          "Jefe de Unidad Académica / Comité de titulación",
+          "Designa al asesor y al comité de titulación."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y proyecta la resolución de expedito."
+        ],
+        [
+          "Director General",
+          "Firma la RD que te declara expedito."
+        ],
+        [
+          "Comité de titulación",
+          "Aplica el examen de suficiencia profesional."
+        ],
+        [
+          "Secretario Académico",
+          "Revisa el informe del comité, publica resultados y emite la RD de otorgamiento."
+        ],
+        [
+          "Director General",
+          "Firma la RD de otorgamiento."
+        ],
+        [
+          "Secretario Académico",
+          "Hace el caligrafiado del título."
+        ],
+        [
+          "Director General",
+          "Firma el título."
+        ],
+        [
+          "Secretario Académico",
+          "Registra en el sistema TITULA."
+        ],
+        [
+          "MINEDU",
+          "Emite el código del título previa verificación."
+        ],
+        [
+          "Secretario Académico",
+          "Registra en el libro y entrega el título."
+        ]
+      ],
+      "nota": "El derecho de título según el MPA es S/ 1 550.00 (TUPA 6.2). El TUPA cobra además S/ 150.00 por el examen (6.3)."
+    },
+    {
+      "id": "11",
+      "nombre": "Duplicado de grado o título",
+      "pagina": 77,
+      "tupa": [
+        "6.8",
+        "6.9"
+      ],
+      "descripcion": "Solo por pérdida, robo o deterioro del original. El duplicado anula el original, pero no sus efectos, y se registra en el registro especial de duplicados.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de duplicado",
+        "RD del director con los datos del grado o título original",
+        "Dos (02) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Denuncia policial por pérdida o robo",
+        "En caso de deterioro, el original"
+      ],
+      "costo": "S/ 800.00 (título) · S/ 400.00 (grado)",
+      "plazoDias": 60,
+      "pasos": [
+        [
+          "Profesional técnico / Mesa de partes",
+          "Solicita los requisitos."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de duplicado."
+        ],
+        [
+          "Profesional técnico / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y emite informe."
+        ],
+        [
+          "Director General",
+          "Aprueba el duplicado con RD."
+        ],
+        [
+          "MINEDU",
+          "Verifica y aprueba con oficio."
+        ],
+        [
+          "Director General",
+          "Recibe el oficio e informa a Secretaría Académica."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega el duplicado."
+        ]
+      ]
+    },
+    {
+      "id": "12",
+      "nombre": "Rectificación de grado o título",
+      "pagina": 80,
+      "tupa": [
+        "12.2",
+        "12.3"
+      ],
+      "descripcion": "Corrige el nombre o apellido por resolución administrativa o judicial, o por errores materiales. Si el error es del instituto, no pagas.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de rectificación de datos",
+        "Documento que acredite los datos a rectificar"
+      ],
+      "costo": "S/ 500.00 (título) · S/ 250.00 (grado)",
+      "plazoDias": 45,
+      "pasos": [
+        [
+          "Profesional técnico / Mesa de partes",
+          "Solicita los requisitos."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de rectificación."
+        ],
+        [
+          "Profesional técnico / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el expediente y emite informe."
+        ],
+        [
+          "Director General",
+          "Aprueba la rectificación con RD."
+        ],
+        [
+          "MINEDU",
+          "Verifica y aprueba con oficio."
+        ],
+        [
+          "Director General",
+          "Recibe el oficio e informa a Secretaría Académica."
+        ],
+        [
+          "Secretario Académico",
+          "Emite, registra y entrega los documentos rectificados."
+        ]
+      ]
+    },
+    {
+      "id": "13",
+      "nombre": "Programa de formación continua",
+      "pagina": 82,
+      "tupa": [
+        "5.10",
+        "5.11",
+        "5.12",
+        "5.13",
+        "5.14",
+        "5.15"
+      ],
+      "descripcion": "Capacitaciones de actualización o especialización para estudiantes y egresados. No otorgan grado ni título. Se certifican con nota mínima de 13 y asistencia mínima del 70 %.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de capacitación",
+        "Constancia de haber aprobado con nota mínima de trece (13)",
+        "Dos (02) fotografías recientes tamaño pasaporte con fondo blanco",
+        "Asistencia mínima del 70 %"
+      ],
+      "costo": "Según horas (S/ 130.00 a S/ 430.00)",
+      "plazoDias": 30,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita los requisitos de la capacitación."
+        ],
+        [
+          "Jefe de Unidad Académica",
+          "Evalúa la demanda y propone la capacitación."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de inscripción."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT para inscribirse."
+        ],
+        [
+          "Jefe de Unidad Académica",
+          "Inscribe, desarrolla la capacitación y entrega los resultados."
+        ],
+        [
+          "Secretario Académico",
+          "Verifica el informe y emite el certificado."
+        ],
+        [
+          "Director General",
+          "Aprueba con RD y firma los certificados."
+        ],
+        [
+          "Secretario Académico",
+          "Registra y entrega el certificado."
+        ]
+      ]
+    },
+    {
+      "id": "14",
+      "nombre": "Experiencias formativas en situaciones reales de trabajo (EFSRT)",
+      "pagina": 85,
+      "tupa": [
+        "7.1",
+        "7.2",
+        "7.3"
+      ],
+      "descripcion": "Prácticas en contextos reales de trabajo para reforzar tus competencias y tu empleabilidad. El MPA agrupa carta de presentación, fichas y supervisión en un solo proceso.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Ficha de seguimiento académico (Anexo 3)",
+        "Ficha de evaluación de EFSRT (Anexo 4)"
+      ],
+      "costo": 35,
+      "plazoDias": 15,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita la carta de presentación."
+        ],
+        [
+          "Caja",
+          "Cobra la carta de presentación y las fichas de EFSRT."
+        ],
+        [
+          "Secretaría de Dirección",
+          "Elabora y entrega la carta de presentación."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita la supervisión de las EFSRT."
+        ],
+        [
+          "Coordinador de área académica",
+          "Verifica el expediente y asigna un docente supervisor."
+        ],
+        [
+          "Docente supervisor",
+          "Supervisa las actividades y emite el informe de supervisión."
+        ],
+        [
+          "Coordinador de área académica",
+          "Revisa y deriva el expediente a Secretaría Académica."
+        ]
+      ],
+      "nota": "El MPA cobra S/ 35.00 por todo el proceso; en el TUPA 2026 son pagos separados: carta S/ 5.00, supervisión S/ 10.00 y fichas S/ 10.00."
+    },
+    {
+      "id": "15",
+      "nombre": "Otorgamiento de becas",
+      "pagina": 87,
+      "tupa": [
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "2.15",
+        "2.16"
+      ],
+      "descripcion": "Subvención de la matrícula a los mejores puntajes de cada periodo, aprobada por RD: 50 % al primer puesto (promedio mínimo 17) y 25 % al segundo. Hay becas por PIR (100 %), primer puesto en actividades regionales (50 %), hermanos (70 %) y situación socioeconómica precaria (70 %), con promedio mínimo de 13. Si hay empate, todos se benefician.",
+      "requisitos": [
+        "Estar matriculado",
+        "Ser estudiante regular (no inhabilitado por 30 % de inasistencias)",
+        "No tener deudas con el instituto",
+        "Haber obtenido el más alto puntaje del periodo (para el 1.er y 2.º puesto)",
+        "Acreditación de la condición que corresponda (PIR, actividad regional, hermanos o situación socioeconómica)"
+      ],
+      "costo": "Pagas solo la parte no becada",
+      "plazoDias": 10,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita el otorgamiento de la beca."
+        ],
+        [
+          "Secretario Académico",
+          "Consolida puntajes, obtiene los promedios ponderados, determina los primeros puestos y emite informe."
+        ],
+        [
+          "Director General",
+          "Aprueba con RD las becas y notifica al estudiante."
+        ]
+      ],
+      "nota": "El MPA indica 70 % de descuento por hermanos y por situación socioeconómica; el TUPA 2026 indica 30 % por hermanos y 100 % por situación socioeconómica."
+    },
+    {
+      "id": "16a",
+      "nombre": "Evaluación ordinaria",
+      "pagina": 90,
+      "tupa": [],
+      "descripcion": "Se aplica a todos los estudiantes durante cada unidad didáctica, según el sílabo. No es un trámite: no pagas ni presentas nada.",
+      "requisitos": [
+        "Estar matriculado",
+        "Ser estudiante regular (no inhabilitado por 30 % de inasistencias)"
+      ],
+      "costo": 0,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Docente",
+          "Comunica la metodología de evaluación según el sílabo."
+        ],
+        [
+          "Estudiante",
+          "Toma conocimiento de la metodología y las fechas."
+        ],
+        [
+          "Docente",
+          "Aplica la evaluación."
+        ],
+        [
+          "Estudiante",
+          "Rinde la evaluación."
+        ],
+        [
+          "Docente",
+          "Califica y comunica la nota."
+        ],
+        [
+          "Estudiante",
+          "Toma conocimiento de la calificación."
+        ]
+      ],
+      "tramite": {
+        "codigo": "M16.1",
+        "nombre": "Evaluación ordinaria",
+        "inicio": "Docente",
+        "resuelve": "Docente de la unidad didáctica",
+        "categoria": "evaluacion"
+      }
+    },
+    {
+      "id": "16b",
+      "nombre": "Evaluación de recuperación",
+      "pagina": 92,
+      "tupa": [],
+      "descripcion": "Si tu promedio final en una unidad didáctica quedó entre 10 y 12, puedes rendir una evaluación de recuperación para aprobarla. Se registra en un acta de recuperación. Es gratuita.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Estar matriculado",
+        "Ser estudiante regular (no inhabilitado por 30 % de inasistencias)",
+        "Haber obtenido un promedio final entre 10 y 12"
+      ],
+      "costo": 0,
+      "plazoDias": 1,
+      "pasos": [
+        [
+          "Docente",
+          "Comunica las calificaciones por indicador."
+        ],
+        [
+          "Estudiante",
+          "Toma conocimiento de sus calificaciones."
+        ],
+        [
+          "Docente",
+          "Envía la lista de estudiantes que cumplen los requisitos."
+        ],
+        [
+          "Jefe de Unidad Académica",
+          "Convoca al jurado y programa el examen."
+        ],
+        [
+          "Jurado evaluador",
+          "Aplica el examen de recuperación."
+        ],
+        [
+          "Jefe de Unidad Académica",
+          "Comunica los resultados al docente."
+        ],
+        [
+          "Docente",
+          "Registra las notas en REGISTRA y emite el acta de recuperación."
+        ]
+      ],
+      "tramite": {
+        "codigo": "M16.2",
+        "nombre": "Evaluación de recuperación (promedio entre 10 y 12)",
+        "inicio": "Docente",
+        "resuelve": "Jefe de Unidad Académica",
+        "categoria": "evaluacion"
+      }
+    },
+    {
+      "id": "16c",
+      "nombre": "Evaluación extraordinaria",
+      "pagina": 94,
+      "tupa": [
+        "8.1"
+      ],
+      "descripcion": "Si te faltan una (01) o dos (02) unidades didácticas para terminar tu plan de estudios y no han pasado más de tres (03) años. Escala de 0 a 20; se aprueba con 13.",
+      "requisitos": [
+        "Anexo 1 – FUT (solicitud del proceso)",
+        "Recibo por derecho de evaluación extraordinaria",
+        "Ficha de seguimiento académico (Anexo 3)"
+      ],
+      "costo": 75,
+      "plazoDias": 3,
+      "pasos": [
+        [
+          "Estudiante / Mesa de partes",
+          "Solicita los requisitos."
+        ],
+        [
+          "Caja",
+          "Cobra el derecho de evaluación extraordinaria."
+        ],
+        [
+          "Estudiante / Mesa de partes",
+          "Presenta el FUT."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Verifica y designa al docente."
+        ],
+        [
+          "Director General",
+          "Emite la RD de evaluación extraordinaria."
+        ],
+        [
+          "Docente",
+          "Aplica la evaluación y elabora el informe con el registro."
+        ],
+        [
+          "Jefe de Unidad Académica / Coordinador de área",
+          "Revisa el registro de evaluación."
+        ],
+        [
+          "Secretario Académico",
+          "Elabora el acta y la registra en REGISTRA."
+        ]
+      ],
+      "nota": "El MPA fija S/ 75.00; el TUPA 2026 fija S/ 50.00."
+    }
+  ]
+}

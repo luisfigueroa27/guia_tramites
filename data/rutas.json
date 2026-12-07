@@ -1,0 +1,411 @@
+{
+  "rutas": [
+    {
+      "id": "postular",
+      "prioridad": 1,
+      "titulo": "Quiero postular e ingresar",
+      "descripcion": "Del prospecto a tu primera matrícula. Eliges la modalidad de admisión que te corresponde.",
+      "tipo": "mixto",
+      "perfiles": ["postulante"],
+      "aviso": "Orden referencial: el TUPA no fija la secuencia. Confírmala con la Unidad Administrativa.",
+      "etapas": [
+        {
+          "titulo": "Infórmate sobre el proceso",
+          "modo": "paso",
+          "tramites": ["1.3"]
+        },
+        {
+          "titulo": "Inscríbete por tu modalidad",
+          "modo": "elegir",
+          "nota": "Elige solo la modalidad por la que postulas.",
+          "tramites": [
+            { "codigo": "1.1", "cuando": "Postulas por examen ordinario" },
+            { "codigo": "1.2.1", "cuando": "Tienes derecho a exoneración (presentas acreditación)" },
+            { "codigo": "1.2.2", "cuando": "Prestaste servicio militar voluntario" },
+            { "codigo": "1.2.3", "cuando": "Ingresas por el programa PIR (ingreso extraordinario)" },
+            { "codigo": "1.2.4", "cuando": "Tienes discapacidad (CONADIS) o habilidades especiales" },
+            { "codigo": "1.2.5", "cuando": "Te reincorporas luego de un embarazo" },
+            { "codigo": "1.2.6", "cuando": "Eres persona adulta mayor" },
+            { "codigo": "1.2.7", "cuando": "Eres persona con discapacidad de las Fuerzas Armadas o la PNP" },
+            { "codigo": "1.2.8", "cuando": "Eres cónyuge o hijo de personal del instituto" }
+          ]
+        },
+        {
+          "titulo": "Si perdiste tu carnet de postulante",
+          "modo": "si",
+          "tramites": ["1.4"]
+        },
+        {
+          "titulo": "Si ingresas, matricúlate",
+          "modo": "paso",
+          "tramites": ["2.1"]
+        }
+      ]
+    },
+    {
+      "id": "matricula",
+      "prioridad": 2,
+      "titulo": "Me matriculo cada semestre",
+      "descripcion": "Ratifica tu matrícula en fecha, o regulariza si te pasaste del plazo.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante"],
+      "aviso": "El TUPA detalla solo los semestres III al VI. Para otros casos consulta en Secretaría Académica.",
+      "etapas": [
+        {
+          "titulo": "Ratifica tu matrícula",
+          "modo": "elegir",
+          "nota": "Depende de tu año de ingreso.",
+          "tramites": [
+            { "codigo": "2.2", "cuando": "Ingresaste desde 2025 (semestres III y IV)" },
+            { "codigo": "2.3", "cuando": "Ingresaste antes de 2025 (semestres V y VI)" }
+          ]
+        },
+        {
+          "titulo": "Si te pasaste del plazo",
+          "modo": "si",
+          "nota": "Reemplaza a la ratificación en fecha: no pagas las dos.",
+          "tramites": [
+            { "codigo": "2.4", "cuando": "Ingresaste desde 2025" },
+            { "codigo": "2.5", "cuando": "Estás en V o VI semestre" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pagar-menos",
+      "prioridad": 5,
+      "titulo": "Quiero pagar menos por mi matrícula",
+      "descripcion": "Becas por puesto y descuentos por hermanos o situación económica. Usas solo la que te corresponde.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante"],
+      "aviso": "El monto que figura es lo que pagas por la matrícula con el beneficio ya aplicado.",
+      "etapas": [
+        {
+          "titulo": "Becas",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "2.11", "cuando": "Fuiste primer puesto (50% de la matrícula)" },
+            { "codigo": "2.12", "cuando": "Fuiste segundo puesto (25% de la matrícula)" },
+            { "codigo": "2.13", "cuando": "Fuiste primer puesto en actividades regionales (50%)" }
+          ]
+        },
+        {
+          "titulo": "Descuentos",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "2.14", "cuando": "Tienes hermanos en el instituto e ingresaste desde 2025 (30%)" },
+            { "codigo": "2.15", "cuando": "Tienes hermanos en el instituto e ingresaste antes de 2025 (30%)" },
+            { "codigo": "2.16", "cuando": "Tu situación socioeconómica es precaria (100%)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dejar-estudiar",
+      "prioridad": 3,
+      "titulo": "Necesito dejar de estudiar un tiempo",
+      "descripcion": "Si aún no te matriculas, reserva. Si ya estás estudiando, pide licencia. Al volver, reincorpórate.",
+      "tipo": "mixto",
+      "perfiles": ["estudiante"],
+      "etapas": [
+        {
+          "titulo": "Pausa tus estudios",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "2.7", "cuando": "Aún no te has matriculado en el semestre" },
+            { "codigo": "2.8", "cuando": "Ya estás estudiando" }
+          ]
+        },
+        {
+          "titulo": "Si la licencia la otorga el instituto",
+          "modo": "si",
+          "nota": "La inicia Secretaría Académica con una resolución; normalmente no la pides tú.",
+          "tramites": ["2.9"]
+        },
+        {
+          "titulo": "Al volver, reincorpórate",
+          "modo": "paso",
+          "tramites": ["2.10"]
+        }
+      ]
+    },
+    {
+      "id": "desaprobe",
+      "prioridad": 4,
+      "titulo": "Desaprobé una unidad didáctica",
+      "descripcion": "Dos caminos para recuperar la unidad: rendir una evaluación extraordinaria o volver a llevarla.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante"],
+      "aviso": "Cuál te corresponde lo define el reglamento académico, no el TUPA. Consúltalo en Secretaría Académica.",
+      "etapas": [
+        {
+          "titulo": "Recupera la unidad",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "8.1", "cuando": "Quieres rendir una evaluación extraordinaria" },
+            { "codigo": "2.6", "cuando": "Vas a volver a llevar la unidad (repitencia)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "convalidar",
+      "titulo": "Quiero convalidar lo que ya aprobé",
+      "descripcion": "Reconoce unidades, competencias o prácticas que ya aprobaste. Elige según lo que quieres convalidar.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante"],
+      "etapas": [
+        {
+          "titulo": "¿Qué quieres convalidar?",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "3.1", "cuando": "Pasas de un plan de estudios a otro" },
+            { "codigo": "3.2", "cuando": "Unidades didácticas sueltas (presentas sílabus)" },
+            { "codigo": "3.3", "cuando": "Unidades de competencia" },
+            { "codigo": "3.4", "cuando": "Tus prácticas (EFSRT)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "traslado",
+      "titulo": "Me cambio de carrera o de instituto",
+      "descripcion": "Traslados internos y externos. Sigue solo el camino de tu situación.",
+      "tipo": "mixto",
+      "perfiles": ["estudiante", "postulante"],
+      "aviso": "Orden referencial: confirma con Secretaría Académica si la constancia de vacante va antes del traslado.",
+      "etapas": [
+        {
+          "titulo": "Si vienes de otra institución",
+          "modo": "si",
+          "nota": "Solicita antes tu constancia de vacante.",
+          "tramites": ["5.5"]
+        },
+        {
+          "titulo": "Pide tu traslado",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "4.1", "cuando": "Cambias de programa dentro del instituto" },
+            { "codigo": "4.2", "cuando": "Vienes de otra institución" },
+            { "codigo": "4.3", "cuando": "Te vas a otra institución" }
+          ]
+        },
+        {
+          "titulo": "Si tienes unidades aprobadas que reconocer",
+          "modo": "si",
+          "tramites": ["3.1"]
+        }
+      ]
+    },
+    {
+      "id": "practicas",
+      "prioridad": 7,
+      "titulo": "Voy a hacer mis prácticas (EFSRT)",
+      "descripcion": "Carta de presentación, fichas, supervisión, seguimiento y revisión del informe.",
+      "tipo": "pasos",
+      "perfiles": ["estudiante"],
+      "aviso": "Orden referencial: confírmalo con Secretaría Académica.",
+      "etapas": [
+        { "titulo": "Pide tu carta de presentación", "modo": "paso", "tramites": ["7.1"] },
+        { "titulo": "Adquiere tus fichas de EFSRT", "modo": "paso", "tramites": ["7.3"] },
+        { "titulo": "Solicita la supervisión", "modo": "paso", "tramites": ["7.2"] },
+        { "titulo": "Presenta tu ficha de seguimiento", "modo": "paso", "tramites": ["7.4"] },
+        { "titulo": "Entrega tu informe para revisión", "modo": "paso", "tramites": ["7.5"] }
+      ]
+    },
+    {
+      "id": "constancias",
+      "prioridad": 6,
+      "titulo": "Necesito una constancia, certificado o copia",
+      "descripcion": "Documentos académicos y copias fedateadas. Elige el que necesitas.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante", "egresado"],
+      "etapas": [
+        {
+          "titulo": "Constancias",
+          "modo": "elegir",
+          "tramites": ["5.4", "5.1", "5.2", "5.6", "5.3", "5.7"]
+        },
+        {
+          "titulo": "Certificados",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "5.8", "cuando": "Certificado con todas tus notas" },
+            { "codigo": "5.9", "cuando": "Certificado por módulo (pide fichas de EFSRT)" }
+          ]
+        },
+        {
+          "titulo": "Copias y fedateo",
+          "modo": "elegir",
+          "tramites": ["10.4", "10.5", "11.13"]
+        },
+        {
+          "titulo": "Para ex trabajadores del instituto",
+          "modo": "elegir",
+          "tramites": ["11.12"]
+        }
+      ]
+    },
+    {
+      "id": "titularse",
+      "prioridad": 8,
+      "titulo": "Me quiero titular",
+      "descripcion": "Del certificado de estudios al título en mano. Los pasos opcionales dependen de tu modalidad.",
+      "tipo": "mixto",
+      "perfiles": ["egresado"],
+      "aviso": "El orden 5.8 → 6.1 → 6.2 lo respalda el TUPA (6.1 pide el certificado y 6.2 pide el bachiller). El lugar de los demás es referencial: confírmalo con Secretaría Académica.",
+      "etapas": [
+        { "titulo": "Certificado de estudios", "modo": "paso", "tramites": ["5.8"] },
+        { "titulo": "Grado de Bachiller Técnico", "modo": "paso", "tramites": ["6.1"] },
+        {
+          "titulo": "Si tu modalidad es examen de suficiencia profesional",
+          "modo": "si",
+          "nota": "Los requisitos por modalidad se publican en la Unidad Académica.",
+          "tramites": ["6.3"]
+        },
+        {
+          "titulo": "Si rindes examen teórico práctico",
+          "modo": "si",
+          "tramites": ["6.4"]
+        },
+        { "titulo": "Derecho de titulación", "modo": "paso", "tramites": ["6.6"] },
+        { "titulo": "Título Profesional Técnico", "modo": "paso", "tramites": ["6.2"] },
+        { "titulo": "Caligrafiado del título", "modo": "paso", "tramites": ["6.7"] },
+        {
+          "titulo": "Si quieres tu medalla",
+          "modo": "si",
+          "tramites": ["6.5"]
+        }
+      ]
+    },
+    {
+      "id": "duplicados",
+      "titulo": "Perdí mi título o grado",
+      "descripcion": "Pide un duplicado. Necesitas la denuncia policial por pérdida o robo.",
+      "tipo": "opciones",
+      "perfiles": ["egresado"],
+      "etapas": [
+        {
+          "titulo": "¿Qué documento perdiste?",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "6.8", "cuando": "Tu título profesional técnico" },
+            { "codigo": "6.9", "cuando": "Tu grado de bachiller técnico" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "errores",
+      "titulo": "Hay un error en mis documentos o quiero recuperarlos",
+      "descripcion": "Rectifica un dato mal escrito o recupera documentos que entregaste.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante", "egresado"],
+      "etapas": [
+        {
+          "titulo": "Corregir un dato",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "12.4", "cuando": "Nombres o apellidos en tus documentos académicos" },
+            { "codigo": "12.3", "cuando": "Error en tu grado de bachiller" },
+            { "codigo": "12.2", "cuando": "Error en tu título profesional" }
+          ]
+        },
+        {
+          "titulo": "Recuperar documentos",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "12.1", "cuando": "Certificados, partida de nacimiento u otros que entregaste" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "carnets",
+      "titulo": "Necesito un carnet o fotocheck",
+      "descripcion": "Carnet de estudiante, de biblioteca, fotocheck o carnet de postulante.",
+      "tipo": "opciones",
+      "perfiles": ["postulante", "estudiante"],
+      "etapas": [
+        {
+          "titulo": "¿Cuál necesitas?",
+          "modo": "elegir",
+          "tramites": [
+            { "codigo": "9.1", "cuando": "Carnet de estudiante" },
+            { "codigo": "11.14", "cuando": "Fotocheck de estudiante" },
+            { "codigo": "9.2", "cuando": "Carnet para usar la biblioteca" },
+            { "codigo": "1.4", "cuando": "Perdiste tu carnet de postulante" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cursos",
+      "titulo": "Quiero llevar un curso o certificarme",
+      "descripcion": "Cursos del instituto y certificaciones por horas teóricas o prácticas.",
+      "tipo": "opciones",
+      "perfiles": ["publico", "estudiante", "egresado"],
+      "etapas": [
+        {
+          "titulo": "Cursos del instituto",
+          "modo": "elegir",
+          "tramites": ["10.1", "10.2", "10.3"]
+        },
+        {
+          "titulo": "Certificación por horas teóricas",
+          "modo": "elegir",
+          "tramites": ["5.10", "5.11", "5.12"]
+        },
+        {
+          "titulo": "Certificación por horas prácticas",
+          "modo": "elegir",
+          "tramites": ["5.13", "5.14", "5.15"]
+        }
+      ]
+    },
+    {
+      "id": "servicios",
+      "titulo": "Servicios para estudiantes",
+      "descripcion": "Equipos, internet, guías de aprendizaje y solaperas a precio de estudiante.",
+      "tipo": "opciones",
+      "perfiles": ["estudiante"],
+      "etapas": [
+        {
+          "titulo": "¿Qué necesitas?",
+          "modo": "elegir",
+          "tramites": ["11.15", "11.6", "11.11", "11.17"]
+        }
+      ]
+    },
+    {
+      "id": "alquileres",
+      "titulo": "Quiero alquilar un espacio o equipo",
+      "descripcion": "Auditorio, aulas, patio, grass sintético, laboratorio, equipo multimedia, cafetín y tiendas.",
+      "tipo": "opciones",
+      "perfiles": ["publico"],
+      "aviso": "Algunos alquileres piden solicitud y convenio de contrata. Los montos de cafetín, tiendas y grass por periodos largos son según contrata.",
+      "etapas": [
+        {
+          "titulo": "Auditorio, aulas y patio",
+          "modo": "elegir",
+          "tramites": ["11.1", "11.2", "11.10"]
+        },
+        {
+          "titulo": "Grass sintético",
+          "modo": "elegir",
+          "tramites": ["11.8", "11.9", "11.4"]
+        },
+        {
+          "titulo": "Equipos y laboratorio",
+          "modo": "elegir",
+          "tramites": ["11.5", "11.7"]
+        },
+        {
+          "titulo": "Cafetín y tiendas",
+          "modo": "elegir",
+          "tramites": ["11.16", "11.3"]
+        }
+      ]
+    }
+  ]
+}

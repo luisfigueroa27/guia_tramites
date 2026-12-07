@@ -1,0 +1,80 @@
+{
+  "terminos": [
+    {
+      "termino": "FUT",
+      "definicion": "Formulario Único de Trámite. Es la solicitud que acompaña casi todos los trámites de Mesa de partes. Puedes llenarlo en línea desde la ficha del trámite."
+    },
+    {
+      "termino": "Recibo",
+      "definicion": "Comprobante que te entrega Caja cuando pagas. Paga primero y guárdalo."
+    },
+    {
+      "termino": "EFSRT",
+      "definicion": "Experiencias Formativas en Situaciones Reales de Trabajo: las prácticas de tu programa."
+    },
+    {
+      "termino": "EBR / EBA",
+      "definicion": "Educación Básica Regular / Educación Básica Alternativa. Tu certificado de secundaria (1° a 5°)."
+    },
+    {
+      "termino": "PIR",
+      "definicion": "Programa Integral de Reparaciones, para víctimas de la violencia 1980–2000."
+    },
+    {
+      "termino": "CONADIS",
+      "definicion": "Consejo Nacional para la Integración de la Persona con Discapacidad. Emite el carnet o constancia."
+    },
+    {
+      "termino": "UD",
+      "definicion": "Unidad Didáctica: cada curso de tu plan de estudios."
+    },
+    {
+      "termino": "IES",
+      "definicion": "Institución de Educación Superior (otro instituto o universidad)."
+    },
+    {
+      "termino": "Acreditación",
+      "definicion": "Documento que prueba tu situación (constancia médica, de trabajo, socioeconómica, etc.)."
+    },
+    {
+      "termino": "Partida",
+      "definicion": "Partida o acta de nacimiento."
+    },
+    {
+      "termino": "Boleta",
+      "definicion": "Boleta de notas del último periodo."
+    },
+    {
+      "termino": "UIT",
+      "definicion": "Unidad Impositiva Tributaria. El TUPA fija cada costo como % de S/ 5,500."
+    },
+    {
+      "termino": "MPA",
+      "definicion": "Manual de Procesos Académicos del instituto (2025–2031). Explica paso a paso quién atiende cada trámite."
+    },
+    {
+      "termino": "TUPA",
+      "definicion": "Texto Único de Procedimientos Administrativos: la norma que fija los costos y plazos oficiales de cada trámite."
+    },
+    {
+      "termino": "RD",
+      "definicion": "Resolución Directoral: documento firmado por el Director General que autoriza tu trámite."
+    },
+    {
+      "termino": "REGISTRA",
+      "definicion": "Sistema del MINEDU donde se registran matrículas, notas, licencias y convalidaciones."
+    },
+    {
+      "termino": "TITULA",
+      "definicion": "Sistema del MINEDU donde se registran los grados y títulos."
+    },
+    {
+      "termino": "Anexo 3",
+      "definicion": "Ficha de seguimiento académico: resume tu avance y notas en el programa."
+    },
+    {
+      "termino": "Anexo 4",
+      "definicion": "Ficha de evaluación de tus prácticas (EFSRT)."
+    }
+  ]
+}

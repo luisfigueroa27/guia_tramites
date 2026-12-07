@@ -1,0 +1,7 @@
+node_modules/
+frontend/dist/
+backend/config/config.php
+.env
+.env.local
+*.log
+.DS_Store

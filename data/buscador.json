@@ -1,0 +1,348 @@
+{
+  "palabrasIgnoradas": [
+    "que",
+    "quiero",
+    "para",
+    "una",
+    "mis",
+    "por",
+    "como",
+    "necesito",
+    "tengo",
+    "esta",
+    "estoy",
+    "hacer",
+    "del",
+    "los",
+    "las",
+    "con",
+    "mi",
+    "me",
+    "un",
+    "de",
+    "el",
+    "la",
+    "en",
+    "y"
+  ],
+  "sinonimos": {
+    "titul": [
+      "titulo",
+      "bachiller",
+      "titulacion",
+      "suficiencia",
+      "jurado",
+      "caligrafiado",
+      "medallas"
+    ],
+    "gradu": [
+      "titulo",
+      "bachiller"
+    ],
+    "egres": [
+      "egreso",
+      "titulo",
+      "bachiller"
+    ],
+    "dejar": [
+      "licencia",
+      "reserva"
+    ],
+    "pausa": [
+      "licencia",
+      "reserva"
+    ],
+    "retir": [
+      "licencia",
+      "reserva",
+      "traslado"
+    ],
+    "suspend": [
+      "licencia",
+      "reserva"
+    ],
+    "volver": [
+      "reincorporacion"
+    ],
+    "regres": [
+      "reincorporacion"
+    ],
+    "jale": [
+      "repitencia",
+      "extraordinaria"
+    ],
+    "jalé": [
+      "repitencia",
+      "extraordinaria"
+    ],
+    "desaprob": [
+      "repitencia",
+      "extraordinaria"
+    ],
+    "repet": [
+      "repitencia"
+    ],
+    "recuper": [
+      "extraordinaria",
+      "repitencia"
+    ],
+    "barat": [
+      "beca",
+      "descuento"
+    ],
+    "menos": [
+      "beca",
+      "descuento"
+    ],
+    "pag": [
+      "beca",
+      "descuento",
+      "caja"
+    ],
+    "descuent": [
+      "descuento",
+      "beca"
+    ],
+    "beca": [
+      "beca"
+    ],
+    "herman": [
+      "hermanos"
+    ],
+    "pobre": [
+      "socioeconomica"
+    ],
+    "econom": [
+      "socioeconomica"
+    ],
+    "cambi": [
+      "traslado",
+      "convalidacion"
+    ],
+    "instit": [
+      "traslado",
+      "ies"
+    ],
+    "carrera": [
+      "traslado interno"
+    ],
+    "practic": [
+      "efsrt",
+      "experiencias",
+      "carta"
+    ],
+    "pasant": [
+      "efsrt"
+    ],
+    "nombre": [
+      "rectificacion",
+      "nombres"
+    ],
+    "mal": [
+      "rectificacion"
+    ],
+    "error": [
+      "rectificacion"
+    ],
+    "corrig": [
+      "rectificacion"
+    ],
+    "perd": [
+      "duplicado",
+      "perdida",
+      "carnet"
+    ],
+    "robo": [
+      "duplicado"
+    ],
+    "notas": [
+      "boleta",
+      "actas",
+      "constancia de estudios"
+    ],
+    "ingles": [
+      "ingles"
+    ],
+    "postul": [
+      "admision"
+    ],
+    "ingres": [
+      "admision",
+      "ingreso"
+    ],
+    "examen": [
+      "admision",
+      "suficiencia",
+      "extraordinaria"
+    ],
+    "carne": [
+      "carnet",
+      "fotocheck"
+    ],
+    "alquil": [
+      "alquiler"
+    ],
+    "cancha": [
+      "grass"
+    ],
+    "futbol": [
+      "grass"
+    ],
+    "local": [
+      "auditorio",
+      "patio",
+      "aula"
+    ]
+  },
+  "intenciones": [
+    {
+      "claves": [
+        "jale",
+        "jalad",
+        "desaprob",
+        "repet",
+        "recuper",
+        "reprob"
+      ],
+      "titulo": "Desaprobaste una unidad didáctica",
+      "respuesta": "Si tu promedio final quedó entre 10 y 12, puedes rendir la evaluación de recuperación, que es gratuita. Si no, tienes dos caminos: la evaluación extraordinaria (si te faltan una o dos unidades para terminar) o volver a llevar la unidad pagando la matrícula por repitencia.",
+      "tramites": [
+        "M16.2",
+        "8.1",
+        "2.6"
+      ]
+    },
+    {
+      "claves": [
+        "titul",
+        "gradu",
+        "bachill"
+      ],
+      "titulo": "Quieres obtener tu grado y título",
+      "respuesta": "Primero tramitas el Grado de Bachiller Técnico y luego el Título Profesional Técnico. Revisa la ruta completa en “Rutas frecuentes”.",
+      "tramites": [
+        "6.1",
+        "6.2",
+        "6.6"
+      ]
+    },
+    {
+      "claves": [
+        "barat",
+        "menos",
+        "beca",
+        "descuent",
+        "herman",
+        "pobre",
+        "econom"
+      ],
+      "titulo": "Quieres pagar menos por tu matrícula",
+      "respuesta": "Hay becas por puesto (50% o 25%) y descuentos por hermanos (30%) o por situación socioeconómica precaria (100%). El monto que figura es lo que pagas con el beneficio.",
+      "tramites": [
+        "2.11",
+        "2.12",
+        "2.13",
+        "2.14",
+        "2.15",
+        "2.16"
+      ]
+    },
+    {
+      "claves": [
+        "cambi",
+        "traslad",
+        "instit",
+        "carrera",
+        "otra"
+      ],
+      "titulo": "Quieres cambiar de programa o de instituto",
+      "respuesta": "Si te quedas en el instituto pero cambias de programa, es un traslado interno. Si vienes de otra institución o te vas a otra, es un traslado externo.",
+      "tramites": [
+        "4.1",
+        "4.2",
+        "4.3",
+        "5.5"
+      ]
+    },
+    {
+      "claves": [
+        "nombre",
+        "apellid",
+        "rectific",
+        "escrit",
+        "error",
+        "corrig"
+      ],
+      "titulo": "Hay un error en tus datos",
+      "respuesta": "Se corrige con una rectificación. Elige la que corresponda al documento que tiene el error.",
+      "tramites": [
+        "12.4",
+        "12.2",
+        "12.3"
+      ]
+    },
+    {
+      "claves": [
+        "dejar",
+        "pausa",
+        "retir",
+        "suspend",
+        "licenc",
+        "reserv",
+        "viaj"
+      ],
+      "titulo": "Necesitas dejar de estudiar un tiempo",
+      "respuesta": "Si todavía no te matriculaste, pide reserva de matrícula. Si ya estás estudiando, pide licencia de estudios. Al volver, solicita tu reincorporación.",
+      "tramites": [
+        "2.7",
+        "2.8",
+        "2.10"
+      ]
+    },
+    {
+      "claves": [
+        "volver",
+        "regres",
+        "reincorp",
+        "retom"
+      ],
+      "titulo": "Quieres retomar tus estudios",
+      "respuesta": "Solicita tu reincorporación en Mesa de partes con la resolución de tu licencia o reserva.",
+      "tramites": [
+        "2.10"
+      ]
+    },
+    {
+      "claves": [
+        "perd",
+        "robo",
+        "robar",
+        "extravi",
+        "duplic"
+      ],
+      "titulo": "Perdiste un documento",
+      "respuesta": "Para el título o el grado se pide un duplicado con denuncia policial. Para el carnet de postulante basta con el recibo y una foto.",
+      "tramites": [
+        "6.8",
+        "6.9",
+        "1.4"
+      ]
+    },
+    {
+      "claves": [
+        "practic",
+        "pasant",
+        "efsrt",
+        "modul"
+      ],
+      "titulo": "Vas a hacer tus prácticas (EFSRT)",
+      "respuesta": "Empiezas pidiendo tu carta de presentación y las fichas. Al terminar, presentas tu informe para revisión.",
+      "tramites": [
+        "7.1",
+        "7.3",
+        "7.2",
+        "7.5"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1419 @@
+{
+  "fuente": "TUPA 2026 – IESP Manuel Antonio Hierro Pozo",
+  "uit": 5500,
+  "tramites": [
+    {
+      "codigo": "1.1",
+      "nombre": "Admisión Ordinario",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "DNI",
+        "Fotografía",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 5.456,
+      "costo": 300,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.1",
+      "nombre": "Admisión por Exoneración",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Acreditación",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 3.637,
+      "costo": 200,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.2",
+      "nombre": "Admisión por Servicio Militar Voluntario",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Constancia SM",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 3.637,
+      "costo": 200,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.3",
+      "nombre": "Admisión por Ingreso Extraordinario (PIR)",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo 0.0",
+        "DNI",
+        "Fotografía",
+        "Constancia PIR",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 0,
+      "costo": 0,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.4",
+      "nombre": "Admisión por Discapacidad o Habilidades Especiales",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Constancia CONADIS",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 3.637,
+      "costo": 200,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.5",
+      "nombre": "Admisión por Reinserción por Embarazo",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Constancia Médica",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.6",
+      "nombre": "Admisión por Persona Adulta Mayor",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.7",
+      "nombre": "Admisión de personas con discapacidad de las Fuerzas Armadas y PNP",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Constancia",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 0,
+      "costo": 0,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.2.8",
+      "nombre": "Inscripción a examen de admisión ordinario para cónyuge e hijos de directivos, jerárquicos, docentes y administrativos",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo",
+        "DNI",
+        "Fotografía",
+        "Partida",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 1,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.3",
+      "nombre": "Prospecto de Admisión",
+      "requisitos": [
+        "Comprobante de pago"
+      ],
+      "porcentajeUIT": 0.546,
+      "costo": 30,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "1.4",
+      "nombre": "Carnet de postulante (en caso de pérdida)",
+      "requisitos": [
+        "Recibo",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "admision"
+    },
+    {
+      "codigo": "2.1",
+      "nombre": "Matrícula de Ingresantes",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "DNI",
+        "Fotografía",
+        "Partida",
+        "Certificado de Estudios del 1° a 5° EBR-EBA"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.2",
+      "nombre": "Ratificación de matrícula regular (ingresantes desde 2025, semestres III y IV)",
+      "requisitos": [
+        "Recibo",
+        "Boleta",
+        "Ficha"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.3",
+      "nombre": "Ratificación de matrícula regular (ingresantes antes de 2025, semestres V y VI)",
+      "requisitos": [
+        "Recibo",
+        "Boleta",
+        "Ficha"
+      ],
+      "porcentajeUIT": 2.182,
+      "costo": 120,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.4",
+      "nombre": "Matrícula extemporánea (ingresantes desde 2025)",
+      "requisitos": [
+        "Recibo",
+        "Boleta",
+        "Ficha"
+      ],
+      "porcentajeUIT": 2.909,
+      "costo": 160,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.5",
+      "nombre": "Matrícula extemporánea V y VI semestre",
+      "requisitos": [
+        "Recibo",
+        "Boleta",
+        "Ficha"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 130,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.6",
+      "nombre": "Matrícula por repitencia por Unidad Didáctica (UD)",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.728,
+      "costo": 40,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.7",
+      "nombre": "Reserva de Matrícula",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.8",
+      "nombre": "Licencia de Estudios",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.9",
+      "nombre": "Licencia de Parte",
+      "requisitos": [
+        "Resolución"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Secretaría Académica",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.10",
+      "nombre": "Reincorporación",
+      "requisitos": [
+        "FUT",
+        "Resolución",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.11",
+      "nombre": "Beca al primer puesto (50% del costo de la matrícula)",
+      "requisitos": [
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.364,
+      "costo": 75,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.12",
+      "nombre": "Beca al segundo puesto (25% del costo de la matrícula)",
+      "requisitos": [
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 2.045,
+      "costo": 112.5,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.13",
+      "nombre": "Beca al primer puesto por actividades regionales (50% del costo de la matrícula)",
+      "requisitos": [
+        "FUT",
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.364,
+      "costo": 75,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.14",
+      "nombre": "Descuento por hermanos (30%; ingresantes desde 2025, semestres III y IV)",
+      "requisitos": [
+        "FUT",
+        "Boleta de Notas",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.909,
+      "costo": 105,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.15",
+      "nombre": "Descuento por hermanos (30%; ingresantes antes de 2025, semestres V y VI)",
+      "requisitos": [
+        "FUT",
+        "Boleta de Notas",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.527,
+      "costo": 84,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "2.16",
+      "nombre": "Descuento por situación socioeconómica precaria (100% del costo de la matrícula)",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0,
+      "costo": 0,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "matricula"
+    },
+    {
+      "codigo": "3.1",
+      "nombre": "Convalidación entre Planes de Estudio",
+      "requisitos": [
+        "FUT",
+        "Planes de estudio",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.455,
+      "costo": 80,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Unidad Académica",
+      "categoria": "convalidacion"
+    },
+    {
+      "codigo": "3.2",
+      "nombre": "Convalidación por Unidades Didácticas",
+      "requisitos": [
+        "FUT",
+        "Sílabus",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.636,
+      "costo": 35,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Unidad Académica / Secretaría Académica",
+      "categoria": "convalidacion"
+    },
+    {
+      "codigo": "3.3",
+      "nombre": "Convalidación por Unidades de Competencia",
+      "requisitos": [
+        "FUT",
+        "Planes de estudio",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1,
+      "costo": 55,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "convalidacion"
+    },
+    {
+      "codigo": "3.4",
+      "nombre": "Convalidación de Experiencias Formativas en Situaciones Reales de Trabajo (EFSRT)",
+      "requisitos": [
+        "FUT",
+        "Constancia",
+        "Itinerario",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.636,
+      "costo": 35,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Unidad Académica / Secretaría Académica",
+      "categoria": "convalidacion"
+    },
+    {
+      "codigo": "10.4",
+      "nombre": "Copia y fedateo de actas de evaluación",
+      "requisitos": [
+        "FUT",
+        "Recibo",
+        "Boleta"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "10.5",
+      "nombre": "Fedateo de sílabus por unidades didácticas / asignatura",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "4.1",
+      "nombre": "Traslado Interno",
+      "requisitos": [
+        "FUT",
+        "Itinerario",
+        "Ficha",
+        "Recibo"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Dirección / Secretaría Académica",
+      "categoria": "traslados"
+    },
+    {
+      "codigo": "4.2",
+      "nombre": "Traslado externo (si vienes de otra IES)",
+      "requisitos": [
+        "FUT",
+        "Certificado",
+        "Resolución",
+        "Documentos",
+        "Recibo"
+      ],
+      "porcentajeUIT": 5.456,
+      "costo": 300,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Dirección / Secretaría Académica",
+      "categoria": "traslados"
+    },
+    {
+      "codigo": "4.3",
+      "nombre": "Traslado externo (si te vas a otra IES)",
+      "requisitos": [
+        "FUT",
+        "Constancia",
+        "Recibo"
+      ],
+      "porcentajeUIT": 6.364,
+      "costo": 350,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Dirección / Secretaría Académica",
+      "categoria": "traslados"
+    },
+    {
+      "codigo": "5.1",
+      "nombre": "Constancia de Ingreso",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.2",
+      "nombre": "Constancia de Egreso",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.3",
+      "nombre": "Constancia de no adeudar (biblioteca, laboratorio, talleres, patrimonio, tesorería y otros)",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.4",
+      "nombre": "Constancia de Estudios",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.5",
+      "nombre": "Constancia de vacante para traslado externo",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.455,
+      "costo": 25,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "traslados"
+    },
+    {
+      "codigo": "5.6",
+      "nombre": "Constancia de Primera Matrícula",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.7",
+      "nombre": "Otras constancias",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría de Dirección",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.8",
+      "nombre": "Certificado de Estudio",
+      "requisitos": [
+        "FUT",
+        "Fotografía",
+        "Recibo"
+      ],
+      "porcentajeUIT": 2.182,
+      "costo": 120,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.9",
+      "nombre": "Certificado Modular",
+      "requisitos": [
+        "FUT",
+        "Fichas EFSRT",
+        "Constancia",
+        "Carta",
+        "DNI",
+        "Ficha",
+        "Fotografía",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.545,
+      "costo": 30,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "5.10",
+      "nombre": "Certificación hasta 40 horas teóricas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 2.364,
+      "costo": 130,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "5.11",
+      "nombre": "Certificación hasta 80 horas teóricas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 3.273,
+      "costo": 180,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "5.12",
+      "nombre": "Certificación hasta 120 horas teóricas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 4.182,
+      "costo": 230,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "5.13",
+      "nombre": "Certificación hasta 40 horas prácticas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 4.182,
+      "costo": 230,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "5.14",
+      "nombre": "Certificación hasta 80 horas prácticas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 6,
+      "costo": 330,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "5.15",
+      "nombre": "Certificación hasta 120 horas prácticas",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "Foto"
+      ],
+      "porcentajeUIT": 7.818,
+      "costo": 430,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "6.1",
+      "nombre": "Grado de Bachiller Técnico",
+      "requisitos": [
+        "FUT",
+        "Certificado",
+        "Constancia de EFSRT",
+        "Constancia de Inglés",
+        "Fotografía",
+        "Recibo"
+      ],
+      "porcentajeUIT": 10.909,
+      "costo": 600,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.2",
+      "nombre": "Título Profesional Técnico",
+      "requisitos": [
+        "FUT",
+        "Certificado",
+        "Grado de Bachiller",
+        "Acta",
+        "Constancia",
+        "Fotografía",
+        "Recibo"
+      ],
+      "porcentajeUIT": 28.182,
+      "costo": 1550,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.3",
+      "nombre": "Examen de Suficiencia Profesional",
+      "requisitos": [
+        "FUT",
+        "Requisitos según modalidad publicados en Unidad Académica",
+        "Recibo"
+      ],
+      "porcentajeUIT": 2.73,
+      "costo": 150,
+      "plazoDias": 30,
+      "inicio": "Unidad Académica",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.4",
+      "nombre": "Derecho por jurado calificador examen teórico práctico",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.364,
+      "costo": 20,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Unidad Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.5",
+      "nombre": "Medallas",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.545,
+      "costo": 30,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Unidad Académica / Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.6",
+      "nombre": "Derecho de Titulación",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 3.637,
+      "costo": 200,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.7",
+      "nombre": "Caligrafiado de formato de título profesional (rotulado)",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.018,
+      "costo": 100,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Director General",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.8",
+      "nombre": "Duplicado de Título Profesional Técnico",
+      "requisitos": [
+        "FUT",
+        "Copia de Título",
+        "DNI",
+        "Resolución",
+        "Fotografía",
+        "Denuncia",
+        "Recibo"
+      ],
+      "porcentajeUIT": 14.545,
+      "costo": 800,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "6.9",
+      "nombre": "Duplicado de Grado de Bachiller Técnico",
+      "requisitos": [
+        "FUT",
+        "Copia de Grado",
+        "DNI",
+        "Resolución",
+        "Fotografía",
+        "Denuncia",
+        "Recibo"
+      ],
+      "porcentajeUIT": 7.273,
+      "costo": 400,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "7.1",
+      "nombre": "Carta de presentación",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría de Dirección",
+      "categoria": "efsrt"
+    },
+    {
+      "codigo": "7.2",
+      "nombre": "Supervisión de Experiencias Formativas en Situaciones Reales de Trabajo (EFSRT)",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Coordinación de Área",
+      "categoria": "efsrt"
+    },
+    {
+      "codigo": "7.3",
+      "nombre": "Fichas de Experiencias Formativas en Situaciones Reales de Trabajo (EFSRT)",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Caja",
+      "categoria": "efsrt"
+    },
+    {
+      "codigo": "7.4",
+      "nombre": "Ficha de seguimiento académico",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.273,
+      "costo": 15,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "efsrt"
+    },
+    {
+      "codigo": "7.5",
+      "nombre": "Revisión de Informe",
+      "requisitos": [
+        "FUT",
+        "Informe",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Coordinación de Área",
+      "categoria": "efsrt"
+    },
+    {
+      "codigo": "8.1",
+      "nombre": "Evaluación Extraordinaria",
+      "requisitos": [
+        "FUT",
+        "Ficha",
+        "DNI",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "evaluacion"
+    },
+    {
+      "codigo": "9.1",
+      "nombre": "Carnet de Estudiante",
+      "requisitos": [
+        "Nómina",
+        "DNI",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 0,
+      "costo": "Según MINEDU",
+      "plazoDias": 30,
+      "inicio": "Secretaría Académica",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "9.2",
+      "nombre": "Carnet de Biblioteca (docentes, alumnos y otros)",
+      "requisitos": [
+        "Recibo",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "10.1",
+      "nombre": "Centro de Preparación Académica",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "DNI",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 6.364,
+      "costo": 350,
+      "plazoDias": 1,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "10.2",
+      "nombre": "Curso de FAB LAB",
+      "requisitos": [
+        "Recibo",
+        "Ficha de inscripción"
+      ],
+      "porcentajeUIT": 6.364,
+      "costo": 350,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Dirección / Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "10.3",
+      "nombre": "Inscripción curso de Inglés B1",
+      "requisitos": [
+        "Recibo",
+        "Ficha",
+        "DNI",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 3.637,
+      "costo": 100,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Dirección / Unidad Administrativa",
+      "categoria": "cursos"
+    },
+    {
+      "codigo": "11.1",
+      "nombre": "Alquiler de auditorio (por hora)",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.546,
+      "costo": 30,
+      "plazoDias": 10,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.2",
+      "nombre": "Alquiler de aula (por hora)",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.364,
+      "costo": 20,
+      "plazoDias": 10,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.3",
+      "nombre": "Alquiler de cafetín, tiendas",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0,
+      "costo": "Según contrata",
+      "plazoDias": 15,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.4",
+      "nombre": "Alquiler de grass por periodos largos",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0,
+      "costo": "Según contrata",
+      "plazoDias": 15,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.5",
+      "nombre": "Alquiler de equipo multimedia a terceros (por hora)",
+      "requisitos": [
+        "Solicitud",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.273,
+      "costo": 15,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.6",
+      "nombre": "Alquiler de equipo multimedia (alumnos, por hora)",
+      "requisitos": [
+        "Solicitud",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.7",
+      "nombre": "Alquiler de laboratorio de cómputo (25 equipos, por hora)",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 1.091,
+      "costo": 60,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.8",
+      "nombre": "Alquiler de grass sintético (por hora), día",
+      "requisitos": [
+        "Solicitud",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.455,
+      "costo": 25,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.9",
+      "nombre": "Alquiler de grass sintético (por hora), noche",
+      "requisitos": [
+        "Solicitud",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.819,
+      "costo": 45,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.10",
+      "nombre": "Alquiler de patio (por día)",
+      "requisitos": [
+        "Solicitud",
+        "Convenio de contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.11",
+      "nombre": "Alquiler de Internet (1 hora)",
+      "requisitos": [
+        "Solicitud",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.037,
+      "costo": 2,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.12",
+      "nombre": "Constancia de servicios prestados (ex trabajadores)",
+      "requisitos": [
+        "FUT",
+        "Resolución / Contrata",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.13",
+      "nombre": "Documentos fedateados de gestión administrativa del Instituto (por hoja)",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.018,
+      "costo": 1,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "11.14",
+      "nombre": "Fotocheck de estudiante",
+      "requisitos": [
+        "Recibo",
+        "Fotografía"
+      ],
+      "porcentajeUIT": 0.091,
+      "costo": 5,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "11.15",
+      "nombre": "Guías de Aprendizaje por Unidad Didáctica",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.273,
+      "costo": 15,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "11.16",
+      "nombre": "Venta de bases para alquiler de tiendas",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.364,
+      "costo": 20,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "11.17",
+      "nombre": "Venta de solaperas",
+      "requisitos": [
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.137,
+      "costo": 7.5,
+      "plazoDias": 30,
+      "inicio": "Caja",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "servicios"
+    },
+    {
+      "codigo": "12.1",
+      "nombre": "Devolución de documentos (certificados, partida de nacimiento y otros)",
+      "requisitos": [
+        "FUT",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.182,
+      "costo": 10,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Jefe Unidad Administrativa",
+      "categoria": "documentos"
+    },
+    {
+      "codigo": "12.2",
+      "nombre": "Rectificación de Título Profesional Técnico",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "DNI",
+        "Fotografía",
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 9.091,
+      "costo": 500,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "12.3",
+      "nombre": "Rectificación de Grado de Bachiller Técnico",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "DNI",
+        "Fotografía",
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 4.546,
+      "costo": 250,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "titulo"
+    },
+    {
+      "codigo": "12.4",
+      "nombre": "Rectificación de nombres y apellidos en documentos académicos",
+      "requisitos": [
+        "FUT",
+        "Acreditación",
+        "DNI",
+        "Partida",
+        "Resolución",
+        "Recibo"
+      ],
+      "porcentajeUIT": 0.91,
+      "costo": 50,
+      "plazoDias": 30,
+      "inicio": "Mesa de partes",
+      "resuelve": "Secretaría Académica",
+      "categoria": "documentos"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# API de la Guía de Trámites – se sube a public_html/api/
+# Todo se envía al front controller y se bloquea el acceso directo al código y a la configuración.
+Options -Indexes
+DirectoryIndex public/index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Bloquea app/, config/, tests/, routes.php y archivos ocultos
+  RewriteRule ^(app|config|tests)(/|$) - [F,L]
+  RewriteRule ^routes\.php$ - [F,L]
+  RewriteRule (^|/)\. - [F,L]
+  # Pasa la cabecera Authorization (algunos hostings la eliminan)
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+  # Todo lo demás va a public/index.php
+  RewriteCond %{REQUEST_URI} !/public/index\.php$
+  RewriteRule ^ public/index.php [L,QSA]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+  # Sin mod_rewrite la API no puede funcionar: se niega todo para no exponer archivos
+  Require all denied
+</IfModule>
+
+<FilesMatch "\.(sql|md|example\.php|log)$">
+  Require all denied
+</FilesMatch>
